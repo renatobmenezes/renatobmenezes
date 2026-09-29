@@ -1,13 +1,13 @@
-# Olá! 👋 Eu sou o Renato Menezes
+# Olá!  Eu sou o Renato Menezes
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou aprendendo desenvolvimento de software por meio de estudos e projetos práticos.
 
-## 👨‍💻 Sobre mim
+##  Sobre mim
 
-- 🎓 23 anos
-- 📚 Estudante do 2º período de Análise e Desenvolvimento de Sistemas
-- 🌱 Atualmente estudando HTML, CSS, JavaScript e Git/GitHub
-- 🚀 Buscando evoluir um projeto de cada vez
+-  23 anos
+-  Estudante do 2º período de Análise e Desenvolvimento de Sistemas
+-  Atualmente estudando HTML, CSS, JavaScript e Git/GitHub
+-  Buscando evoluir um projeto de cada vez
 
 ## 🛠️ Tecnologias
 
